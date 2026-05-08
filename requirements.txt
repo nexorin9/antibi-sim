@@ -1,0 +1,4 @@
+pygame>=2.0
+matplotlib>=3.5
+pytest>=7.0
+pytest-cov>=3.0
